@@ -1,0 +1,147 @@
+/* Загальний фон */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", sans-serif;
+}
+
+.background {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(135deg, #4f46e5, #0ea5e9, #22c55e);
+    background-size: 400% 400%;
+    animation: gradientMove 8s infinite;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0 50%; }
+}
+
+/* Картка */
+.card {
+    width: 380px;
+    background: #ffffffdd;
+    padding: 30px 35px;
+    border-radius: 18px;
+    box-shadow: 0 20px 45px rgba(0,0,0,0.25);
+    backdrop-filter: blur(8px);
+    animation: fadeIn 0.6s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.title {
+    font-size: 26px;
+    margin-bottom: 5px;
+    text-align: center;
+    color: #1f2937;
+}
+
+.subtitle {
+    text-align: center;
+    color: #6b7280;
+    margin-bottom: 20px;
+}
+
+/* Поля */
+.form-group {
+    margin-bottom: 18px;
+}
+
+label {
+    font-weight: 600;
+    margin-bottom: 4px;
+    display: block;
+}
+
+input {
+    width: 100%;
+    padding: 9px 12px;
+    border-radius: 10px;
+    border: 2px solid #d1d5db;
+    font-size: 15px;
+    outline: none;
+    background: #f9fafb;
+    transition: 0.2s;
+}
+
+input:focus {
+    border-color: #3b82f6;
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(59,130,246,0.25);
+}
+
+/* Валідність */
+input.valid {
+    border-color: #22c55e;
+    background: #f0fdf4;
+}
+
+input.invalid {
+    border-color: #ef4444;
+    background: #fef2f2;
+}
+
+.error {
+    color: #dc2626;
+    font-size: 12px;
+    height: 14px;
+    margin-top: 3px;
+}
+
+/* Правила пароля */
+.rules {
+    margin-top: 10px;
+    padding-left: 15px;
+    color: #6b7280;
+    font-size: 12px;
+}
+
+.rules li.good {
+    color: #16a34a;
+    font-weight: 600;
+}
+
+.rules li.bad {
+    color: #dc2626;
+}
+
+/* Чекбокс */
+.checkbox {
+    margin-bottom: 18px;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+/* Кнопка */
+button {
+    width: 100%;
+    padding: 12px 0;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 12px;
+    cursor: not-allowed;
+    background: #9ca3af;
+    color: white;
+    transition: 0.25s;
+}
+
+button.active {
+    background: #2563eb;
+    cursor: pointer;
+    box-shadow: 0 8px 18px rgba(37,99,235,0.35);
+}
+
+button.active:hover {
+    background: #1d4ed8;
+}

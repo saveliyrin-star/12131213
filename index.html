@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Форма аутентифікації</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="background">
+    <div class="card">
+        <h1 class="title">Форма аутентифікації</h1>
+        <p class="subtitle">Заповніть усі поля. Форма активується, коли дані валідні.</p>
+
+        <form id="loginForm">
+
+            <div class="form-group">
+                <label for="firstName">Ім’я</label>
+                <input type="text" id="firstName" placeholder="Олександр">
+                <small class="error"></small>
+            </div>
+
+            <div class="form-group">
+                <label for="lastName">Прізвище</label>
+                <input type="text" id="lastName" placeholder="Шевченко">
+                <small class="error"></small>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Електронна пошта</label>
+                <input type="email" id="email" placeholder="example@gmail.com">
+                <small class="error"></small>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Пароль</label>
+                <input type="password" id="password" placeholder="Введіть пароль">
+                <small class="error"></small>
+
+                <ul class="rules">
+                    <li id="r1">Мінімум 8 символів</li>
+                    <li id="r2">Хоча б одна велика літера</li>
+                    <li id="r3">Хоча б одна маленька літера</li>
+                    <li id="r4">Містити цифру</li>
+                    <li id="r5">Містити спецсимвол (!@#$%^&*)</li>
+                </ul>
+            </div>
+
+            <div class="checkbox">
+                <input type="checkbox" id="showPass">
+                <label for="showPass">Показати пароль</label>
+            </div>
+
+            <button id="submitBtn" disabled>Надіслати</button>
+
+        </form>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
